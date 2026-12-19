@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!-- ============================================================
   Vishal Pratap Singh | GitHub Profile README
   Files required in this repository (named exactly "vishalrajendra"):
@@ -229,3 +230,21 @@ Right now I am sharpening my fundamentals and exploring <b>Generative AI</b> and
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&animation=twinkling&color=0:06b6d4,55:5b21b6,100:0d1117&reversal=false" width="100%" alt="" />
+=======
+## Hi there 👋
+
+<!--
+**vishalrajendra/vishalrajendra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+>>>>>>> fcd00499821412235c5c5df22d3d4e7e3b43ed4a
