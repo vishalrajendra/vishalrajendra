@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 <!-- ============================================================
   Vishal Pratap Singh | GitHub Profile README
   Files required in this repository (named exactly "vishalrajendra"):
